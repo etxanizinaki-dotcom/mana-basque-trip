@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mana's Basque Country Trip</title>
+<meta name="claude:search" content="Illustrated travel page for a retirement trip through the Basque Country: a drawn map with six stops, photo collages for each town and a list of eight must-eat dishes. It includes One Per Bar, a pixel-art endless-runner style arcade game where you jump to grab one pintxo per bar and dodge office reports. Red, green and white with beach and harbour photos.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,600;0,700;1,500&family=Inknut+Antiqua:wght@700;800&family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17120f);--ink:light-dark(#1f1613,#f6efe9);--soft:light-dark(#5b4d46,#c9bbb1);--red:#b3202c;--green:#0b5a3a;--sea:light-dark(#1b6c98,#124a6b);--land:light-dark(#7fae5a,#3f6b3a);--link:light-dark(#0b5a3a,#7fd0a6);--card:light-dark(#fff,#f3ece5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inknut Antiqua",Cambria,Georgia,serif;font-weight:800;line-height:1.2;margin:0;text-wrap:balance}
+h2{font-size:clamp(29px,4.2vw,46px)}p{margin:0 0 1em;max-width:62ch}
+img{display:block;max-width:100%}a{color:var(--link)}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}.in{max-width:1200px;margin:auto}
+.red{background:var(--red);color:#fff}.green{background:var(--green);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:0;border-radius:6px;background:var(--red);color:#fff;font:700 17px Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:#fff;color:#1f1613}.btn:hover{filter:brightness(1.1)}
+:focus-visible{outline:3px solid #ffd34d;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;align-items:center;gap:clamp(12px,3vw,30px);padding:0 max(5vw,16px);height:58px}
+header a{color:var(--ink);text-decoration:none;font-weight:600;line-height:44px}header a:hover{text-decoration:underline}
+header a:first-child{margin-right:auto;font:800 17px "Inknut Antiqua",serif;line-height:44px}
+header .play{background:var(--red);color:#fff;padding:0 16px;border-radius:6px;line-height:40px}
+.hero{position:relative;height:min(82svh,820px);min-height:480px;background:#c79f4a url(img/p1.jpg) 50% 40%/cover;color:#fff;display:flex;align-items:flex-end;padding:0 max(5vw,16px) 128px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(transparent,#2a170599 60%,#2a170566)}
+.hero>div{position:relative}.hero h1{font-size:clamp(38px,6.6vw,80px);line-height:1.12;max-width:13ch}
+.hero p{font-size:clamp(19px,2.2vw,25px);font-style:italic;margin:10px 0 22px}.hero nav{display:flex;gap:12px;flex-wrap:wrap}
+#walk{position:absolute;bottom:14px;left:0;width:78px;height:108px;image-rendering:pixelated;animation:walk 26s linear infinite}
+@keyframes walk{from{transform:translateX(-90px)}to{transform:translateX(100vw)}}
+@media (prefers-reduced-motion:reduce){#walk{left:70%}}
+@media(max-width:560px){header a.x{display:none}}
+</style>
+<header><a href="#top">Mana's trip</a><a class="x" href="#route">Route</a><a class="x" href="#food">Food</a><a class="play" href="#play">Play</a></header>
+<section class="hero" id="top"><div><h1>Mana's Basque Country Trip</h1><p>Retired and very, very hungry</p>
+<nav><a class="btn" href="#route">Follow the route</a><a class="btn alt" href="#play">Play One Per Bar</a></nav></div><canvas id="walk" width="26" height="36" aria-hidden="true"></canvas></section>
+
+<style>
+.pol{margin:0;background:var(--card);color:#1f1613;padding:10px 10px 0;box-shadow:0 2px 4px #0003,0 12px 26px #0003;rotate:var(--r,0deg);transition:rotate .2s}
+.pol:hover{rotate:0deg}.pol button{all:unset;display:block;width:100%;cursor:zoom-in}.pol button:focus-visible{outline:3px solid #ffd34d}
+.pol img{width:100%;height:100%;object-fit:cover}.pol button{aspect-ratio:var(--a,3/2)}
+.pol figcaption{font:italic 700 15px/1.3 "Inknut Antiqua",serif;font-weight:700;text-align:center;padding:9px 0 11px}
+.why{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,6vw,90px);align-items:center}
+.why p{font-size:clamp(18px,1.7vw,21px)}.why h2{margin-bottom:.7em}.why p:last-child{margin:0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}.pair .pol+.pol{margin-top:56px}
+@media(max-width:760px){.why{grid-template-columns:1fr}}
+</style>
+<section class="band red"><div class="in why"><div><h2>So... Mana retired!</h2>
+<p>If you know Mana, you know she's been dreaming about this for a while. Not the retiring part: we mean traveling just to enjoy food.</p>
+<p>But it's good to know that nobody is going to ask you for a report at five in the afternoon.</p>
+<p>So we figured the best way to celebrate was a trip to somewhere with food good enough to justify eating all day. The Basque Country won easily.</p></div>
+<div class="pair" id="whyp"></div></div></section>
+
+<style>
+#route{background:var(--sea);color:#fff;padding-bottom:0}#route .in{padding-bottom:18px}#route p{margin:.4em 0 0;font-size:19px}
+.map{position:relative;max-width:1240px;margin:auto;aspect-ratio:1000/720}
+.map svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.map a{position:absolute;translate:-50% -50%;width:44px;height:44px;display:grid;place-items:center;text-decoration:none;color:#1a1410}
+.map a i{width:clamp(28px,4vw,46px);aspect-ratio:1;border-radius:50%;background:var(--red);color:#fff;border:2px solid #fff;display:grid;place-items:center;font:800 clamp(14px,1.7vw,20px) "Inknut Antiqua",serif}
+.map a:hover i{background:#1f1613}
+.map a b{position:absolute;left:50%;translate:-50% 0;white-space:nowrap;font-size:clamp(13px,1.8vw,20px);line-height:1.2;font-weight:700}
+.map a.up b{bottom:calc(50% + clamp(17px,2.6vw,30px))}.map a.dn b{top:calc(50% + clamp(17px,2.6vw,30px))}
+.map a.sea{color:#fff}:root[data-theme=dark] .map a{color:#fff}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .map a{color:#fff}}
+.map .w{font:italic 700 34px "Inknut Antiqua",serif;fill:#fff;opacity:.5}
+</style>
+<section class="band" id="route"><div class="in"><h2>The plan (more or less)</h2><p>The coast, then inland to Vitoria, then back to the sea and on to Bilbao.</p></div><div class="map" id="map"></div></section>
+
+<style>
+.stop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:clamp(28px,5vw,80px);align-items:center}
+.stop:nth-child(1).flip .txt{order:2}.flip{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+.where{display:flex;align-items:center;gap:12px;font-weight:700;margin-bottom:16px;color:var(--link)}.red .where,.green .where{color:#fff}
+.where i{flex:none;width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:800 19px "Inknut Antiqua",serif}
+.red .where i{background:#fff;color:var(--red)}.txt h2{margin-bottom:.6em}
+.pics{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}.pics .pol{grid-column:span 3}.pics .pol:first-child{grid-column:1/-1;margin:0 5%}.pics.four .pol:not(:first-child){grid-column:span 2}
+@media(max-width:820px){.stop,.flip{grid-template-columns:1fr}.stop:nth-child(1).flip .txt{order:0}.pics.four .pol:not(:first-child){grid-column:span 3}.pics.four .pol:last-child{grid-column:2/6!important}}
+</style>
+<div id="stops"></div>
+
+<style>
+#food{background:#f2c14b;color:#1f1613}#food .hd{display:flex;flex-wrap:wrap;gap:6px 30px;align-items:baseline;justify-content:space-between;margin-bottom:34px}
+#dishes{display:grid;grid-template-columns:repeat(4,1fr);gap:34px 28px}
+#dishes canvas{width:min(100%,168px);aspect-ratio:1;image-rendering:pixelated;display:block;margin-bottom:8px}
+#dishes h3{font-size:20px}#dishes p{font-size:16px;line-height:1.45;margin:4px 0 0}
+@media(max-width:900px){#dishes{grid-template-columns:1fr 1fr;gap:28px 18px}#dishes canvas{width:112px}#dishes h3{font-size:18px}}
+</style>
+<section class="band" id="food"><div class="in"><div class="hd"><h2>What she's eating (non-negotiable)</h2><p>We'll be keeping score.</p></div><div id="dishes"></div></div></section>
+
+<style>
+#play{--p:"Pixelify Sans",monospace}
+#play .in{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:clamp(24px,4vw,56px);align-items:center;max-width:1180px}
+#play .hd{grid-column:1/-1}#play .hd p{margin:.3em 0 0;font-size:18px}
+.cab{width:100%;max-width:max(330px,calc((100svh - 350px)*4/3));margin:auto;background:#8d1721;border-radius:14px 14px 22px 22px;box-shadow:0 26px 50px #0006,inset 0 0 0 3px #d5505a;padding:0 clamp(8px,2vw,20px) 16px;user-select:none;-webkit-user-select:none}
+.awn{height:34px;margin:0 calc(-1*clamp(8px,2vw,20px) - 7px);background:repeating-linear-gradient(90deg,#fff 0 28px,#d0303c 28px 56px);border-radius:12px 12px 0 0;-webkit-mask:radial-gradient(circle at 14px 20px,#000 14px,#0000 14.5px) 0 0/28px 34px,linear-gradient(#000 0 0) 0 0/100% 20px no-repeat;mask:radial-gradient(circle at 14px 20px,#000 14px,#0000 14.5px) 0 0/28px 34px,linear-gradient(#000 0 0) 0 0/100% 20px no-repeat}
+.hud{display:grid;grid-template-columns:1fr auto auto;gap:4px 14px;align-items:center;font:500 18px/1.2 var(--p);padding:9px 2px;color:#fff}
+.hud span:nth-child(2){font-size:23px;min-width:4.5ch;text-align:right}.hud .bel{grid-column:1/-1;display:flex;gap:10px;align-items:center}
+.bar{flex:1;height:14px;background:#3d0910;border:2px solid #fff}#belly{display:block;height:100%;width:100%;background:#f2c14b}
+.hud button{width:44px;height:44px;border:0;border-radius:6px;background:#5f0e16;color:#fff;cursor:pointer;display:grid;place-items:center}.hud button:hover{background:#3d0910}.hud .bt{display:flex;gap:6px}
+.scr{position:relative;aspect-ratio:4/3;background:#2a1a14;border:5px solid #2a0a0d;border-radius:8px;overflow:hidden;touch-action:manipulation;cursor:pointer}
+.scr canvas{width:100%;height:100%;display:block}
+#ov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;padding:12px;background:#1b0b08b0;color:#fff;font:500 clamp(16px,2.6vw,21px)/1.3 var(--p)}
+#ov.top{justify-content:flex-start;background:linear-gradient(#1b0b08e0 38%,#0000 62%)}#ov[hidden]{display:none}
+#ov strong{font-size:clamp(32px,6.4vw,62px);line-height:1;color:#ffd34d;text-shadow:0 4px 0 #8d1721}#ov p{margin:0;max-width:30em}
+#ov .btn{font:700 20px var(--p);border-radius:4px;box-shadow:0 5px 0 #6d0f18}
+#ban{position:absolute;left:0;right:0;top:12%;text-align:center;font:700 clamp(23px,4.4vw,40px)/1.1 var(--p);color:#fff;text-shadow:0 3px 0 #1b0b08,0 0 12px #1b0b08;pointer-events:none}
+#list{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:12px 0}
+#list div{background:#5f0e16;border-radius:5px;aspect-ratio:1;position:relative}#list canvas{width:100%;height:100%;image-rendering:pixelated;opacity:.38;filter:grayscale(1)}
+#list .on{background:#f2c14b}#list .on canvas{opacity:1;filter:none}
+#jump{width:100%;min-height:64px;font:700 26px var(--p);color:#1f1613;background:#f2c14b;border:0;border-radius:10px;box-shadow:0 6px 0 #a87c17;cursor:pointer;touch-action:none}#jump:active{translate:0 4px;box-shadow:0 2px 0 #a87c17}
+.how{display:grid;gap:20px}.how div{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center}.how canvas{width:64px;height:64px;image-rendering:pixelated}.how p{margin:0;font-size:16px;line-height:1.45}.how b{display:block;font-size:18px}
+.how kbd{font:700 15px Figtree;background:#fff;color:#1f1613;border-radius:4px;padding:1px 7px}
+@media(max-width:900px){#play .in{grid-template-columns:1fr}}
+@media(max-width:600px){#play{padding-inline:12px}}
+</style>
+<section class="band green" id="play"><div class="in"><div class="hd"><h2>One Per Bar</h2><p>Six stops, one hungry retiree and a house rule. Get Mana to the family table in Bilbao before her stomach gives up.</p></div>
+<div class="cab" id="cab"><div class="awn"></div>
+<div class="hud"><span id="stop">San Sebastián</span><span id="score">0</span><div class="bt"><button id="mute" aria-label="Mute sound"></button><button id="pause" aria-label="Pause"></button></div><div class="bel">Belly<div class="bar"><i id="belly"></i></div></div></div>
+<div class="scr" id="scr"><canvas id="game" width="960" height="720" role="img" aria-label="Arcade game screen: Mana runs past pintxo bars"></canvas><div id="ban" aria-live="polite"></div>
+<div id="ov"><strong id="ot">One Per Bar</strong><p id="op">Jump for the pintxo you want. Take one and the bar moves on.</p><button class="btn" id="go">Start eating</button></div></div>
+<div id="list" aria-label="Dishes eaten"></div><button id="jump">Jump</button></div>
+<div class="how">
+<div><canvas data-s="gilda" width="24" height="24"></canvas><p><b>One pintxo per bar</b>Three heights, one choice. Dishes missing from your row score most; all eight make a full menu.</p></div>
+<div><canvas data-s="binder" width="24" height="24"></canvas><p><b>Dodge the office</b>Reports, emails and five o'clock alarms all make her hungrier. So do seagulls.</p></div>
+<div><canvas data-s="umbrella" width="24" height="24"></canvas><p><b>Out of office</b>Grab the beach umbrella and run straight through paperwork.</p></div>
+<div><canvas data-s="mana" width="26" height="36" style="height:88px"></canvas><p><b>Controls</b><kbd>Space</kbd> or tap to jump, again in the air to jump higher. Hold for longer jumps. <kbd>P</kbd> pauses, <kbd>M</kbd> mutes.</p></div>
+</div></div></section>
+
+<style>
+.end{position:relative;min-height:min(86svh,820px);background:#1d5f93 url(img/p16.jpg) 50% 30%/cover;color:#fff;padding:clamp(28px,5vw,60px) max(5vw,16px)}
+.end h2{font-size:clamp(38px,7vw,84px);text-shadow:0 2px 18px #06264488}.end p{font-size:clamp(19px,2.2vw,25px);text-shadow:0 1px 8px #062644}
+footer{display:flex;flex-wrap:wrap;gap:6px 26px;padding:20px max(5vw,16px);background:var(--red);color:#fff}footer span{margin-right:auto;line-height:44px}footer a{color:#fff;line-height:44px}
+dialog{border:0;padding:0;background:none;max-width:min(94vw,1190px);max-height:94vh;color:#fff}dialog::backdrop{background:#120a07e6}dialog img{max-height:80vh;margin:auto}dialog form{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;font-weight:600}
+</style>
+<section class="end"><h2>Zorionak, Mana!</h2><p>Congratulations. We love you.</p></section>
+<footer><span>Mana's Basque Country Trip</span><a href="#route">Route</a><a href="#food">Food</a><a href="#play">Play</a><a href="#top">Back to top</a></footer>
+<dialog id="dlg"><img id="dimg" alt=""><form method="dialog"><span id="dcap"></span><button class="btn alt" id="dclose">Close</button></form></dialog>
+
+<script src="sprites.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const pol=([n,c,r,a,pos])=>`<figure class="pol" style="--r:${r}deg;--a:${a||'3/2'}"><button data-n="${n}" data-c="${c}" aria-label="Enlarge photo: ${c}"><img src="img/p${n}.jpg" alt="${c}" loading="lazy" style="object-position:${pos||'50% 50%'}"></button><figcaption>${c}</figcaption></figure>`;
+$('whyp').innerHTML=[[2,'First stop!',3,'4/5'],[1,'La Concha',-3,'4/5']].map(pol).join('');
+const S=[
+['','Hondarribia','Night one: a castle. Yes, really',["We start right on the French border, at the Parador. It's inside the old castle of Charles V, up at the very top of the walled town, and you can see France from across the river.","Walk the old town, then head down to La Marina for the colorful houses and the first pintxos of the trip."],[[9,'Hondarribia from the water',-1.5,'8/5'],[3,'Our castle!',2,'4/3','50% 85%'],[2,'La Marina',-2.5,'4/3']]],
+['red','Donostia / San Sebastián','Pintxo capital of the world',["This is the one she's been looking forward to the most. The Old Town is wall-to-wall bars, every counter covered with little bites.","House rule: one pintxo per bar, then move on. When you can't eat any more, walk it off along La Concha."],[[10,'That view',1.5,'2.6'],[11,'The old port',2.5,'4/3'],[4,'Pintxo time',-2,'4/3']]],
+['','Deba & Mutriku','A quiet night by the sea',["After San Sebastián, a slower day. Deba is a laid-back beach town with a beautiful Gothic church.","A path runs along the coast to Mutriku, an old whaling village that climbs straight up the hill from its harbor. We sleep in Deba."],[[12,'Deba from above',-1.5,'8/5'],[5,'Mutriku',2,'4/3'],[13,'Deba beach',-3,'4/3']]],
+['green','Vitoria-Gasteiz','Vitoria, and lunch at El Portalón',["Then inland to Vitoria, the capital of the Basque Country. It's calm, green and made for walking or biking.","The big plan here is to lunch at El Portalón, a merchants' inn from the 1400s that's now one of the oldest restaurants in the city. Wooden beams, creaky floors, the works."],[[6,'El Portalón',1.5,'8/5'],[15,'Plaza de los Fueros',3,'4/3'],[14,'The old town',-2,'4/3']]],
+['','Mundaka & Urdaibai','Mundaka, for a long, slow lunch',["Back to the coast, to a tiny fishing village where the Urdaibai estuary meets the sea.","Surfers come for the waves. We're coming for grilled fish, the little harbor, and the view of Izaro island."],[[16,'Mundaka and Izaro',-1.5,'8/5'],[7,'The harbor',2,'4/3'],[17,'Urdaibai',-2.5,'4/3']]],
+['red','Bilbao, with the family','And finally: Bilbao, with family',["This is the part that matters most. No schedule, no rush, just long meals with the people she loves.","Maybe a walk along the river to the Guggenheim to say hi to the giant flower puppy, visiting the Museum of Fine Arts, and pintxos in the Plaza Nueva and old town."],[[8,'The Guggenheim',1.5,'8/5'],[19,'From above',2.5,'4/3'],[18,'Plaza Nueva',-2,'4/3'],[20,'Mercado de la Ribera',2,'4/3','70% 50%']]]];
+$('stops').innerHTML=S.map(([c,w,t,p,f],i)=>`<section class="band ${c}" id="stop-${i+1}"><div class="in stop ${i%2?'flip':''}"><div class="txt"><div class="where"><i>${i+1}</i>${w}</div><h2>${t}</h2>${p.map(x=>`<p>${x}</p>`).join('')}</div><div class="pics ${f.length>3?'four':''}">${f.map(pol).join('')}</div></div></section>`).join('');
+
+// Map: real coordinates, equirectangular projection
+const xy=([lo,la])=>[(lo+3.12)*650,(43.54-la)*890];
+const P=[['Hondarribia',-1.79,43.365,'up sea'],['San Sebastián',-1.985,43.32,'dn'],['Deba & Mutriku',-2.355,43.297,'up sea'],['Vitoria',-2.672,42.846,'dn'],['Mundaka',-2.698,43.407,'up sea'],['Bilbao',-2.935,43.263,'dn']];
+const coast=[[-3.4,43.41],[-3.24,43.385],[-3.15,43.352],[-3.08,43.352],[-3.02,43.33],[-3.04,43.378],[-2.95,43.425],[-2.88,43.435],[-2.81,43.432],[-2.752,43.457],[-2.70,43.415],[-2.68,43.395],[-2.638,43.405],[-2.56,43.38],[-2.5,43.366],[-2.42,43.325],[-2.355,43.30],[-2.28,43.302],[-2.2,43.308],[-2.17,43.288],[-2.08,43.312],[-2.0,43.325],[-1.93,43.338],[-1.8,43.385],[-1.785,43.37],[-1.73,43.385],[-1.66,43.40],[-1.56,43.48],[-1.3,43.7]].map(xy);
+const smooth=a=>a.slice(1).reduce((s,p,i)=>s+`Q${a[i]} ${(a[i][0]+p[0])/2},${(a[i][1]+p[1])/2}`,`M${a[0]}`);
+const R=P.map(p=>xy([p[1],p[2]])),d=smooth(coast);
+const hill=(x,y,s)=>`<path d="M${x-70*s} ${y}Q${x-30*s} ${y-52*s} ${x} ${y-50*s}T${x+80*s} ${y}Z" fill="#0b5a3a" opacity=".22"/>`;
+$('map').innerHTML=`<svg viewBox="0 0 1000 720" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="c"><path d="M-2000 0H3000V720H-2000z"/></clipPath></defs><g clip-path="url(#c)"><path d="${d}L3000 0V900H-2000V${coast[0][1]}Z" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="34" stroke-linejoin="round"/><path d="${d}L3000 0V900H-2000V${coast[0][1]}Z" fill="var(--land)"/>${[[520,330,1],[640,400,1.3],[800,350,1.1],[150,420,1.2],[430,470,.9],[880,520,1.5],[620,570,1.2],[90,590,1.3]].map(h=>hill(...h)).join('')}</g><path d="${R.slice(1).reduce((s,p,i)=>{const a=R[i],k=i%2?.12:-.12;return s+`Q${(a[0]+p[0])/2+(p[1]-a[1])*k},${(a[1]+p[1])/2-(p[0]-a[0])*k} ${p}`},`M${R[0]}`)}" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="3 10" stroke-linecap="round"/><text class="w" x="430" y="46">Bay of Biscay</text></svg>`+P.map((p,i)=>`<a href="#stop-${i+1}" class="${p[3]}" style="left:${R[i][0]/10}%;top:${R[i][1]/7.2}%"><i>${i+1}</i><b>${p[0]}</b></a>`).join('');
+
+const D=[['Gilda','Olive, anchovy and a spicy pickled pepper on a toothpick. Where it all started.'],['Tortilla de patatas',"Thick potato omelet. Bonus points if it's a little runny inside."],['Bacalao al pil-pil','Salt cod in a silky olive oil and garlic sauce.'],['Txuleta','A massive grilled rib steak. Bring friends.'],['Pimientos de Gernika','Little green peppers, fried and salted. Dangerous.'],['Marmitako',"The fishermen's tuna and potato stew."],['Txipirones','Baby squid, often in their own black ink.'],['Txistorra','Skinny red sausage, hot off the grill, on bread.']];
+$('dishes').innerHTML=D.map(d=>`<div><canvas width="24" height="24" aria-hidden="true"></canvas><h3>${d[0]}</h3><p>${d[1]}</p></div>`).join('');
+$('list').innerHTML=D.map(d=>`<div title="${d[0]}"><canvas width="24" height="24"></canvas></div>`).join('');
+for(const id of['dishes','list'])document.querySelectorAll('#'+id+' canvas').forEach((c,i)=>c.getContext('2d').drawImage(SPR.dish[i],0,0));
+document.querySelectorAll('[data-s]').forEach(c=>c.getContext('2d').drawImage({gilda:SPR.dish[0],binder:SPR.binder,umbrella:SPR.umbrella,mana:SPR.jump}[c.dataset.s],0,0));
+const wk=$('walk').getContext('2d');let wf=0;const wd=()=>{wk.clearRect(0,0,26,36);wk.drawImage(SPR.run[wf++%SPR.run.length],0,0)};wd();
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{if(scrollY<innerHeight)wd()},110);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-n]');if(b){$('dimg').src=`img/p${b.dataset.n}.jpg`;$('dimg').alt=$('dcap').textContent=b.dataset.c;$('dlg').showModal()}else if(e.target===$('dlg'))$('dlg').close()});
+}
+</script>
+<script src="game.js"></script>
+</body></html>
